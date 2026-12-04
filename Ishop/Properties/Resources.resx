@@ -121,16 +121,34 @@
   <data name="4092564-about-mobile-ui-profile-ui-user-website_114033" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\4092564-about-mobile-ui-profile-ui-user-website_114033.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="3643769-building-home-house-main-menu-start_113416" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\3643769-building-home-house-main-menu-start_113416.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="group-of-people-in-a-formation_icon-icons.com_70476" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\group-of-people-in-a-formation_icon-icons.com_70476.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="4092564-about-mobile-ui-profile-ui-user-website_114033 (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\4092564-about-mobile-ui-profile-ui-user-website_114033 (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Ishop" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Ishop.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="wondicon-ui-free-parcel_111208" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\wondicon-ui-free-parcel_111208.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="images (4)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\images (4).jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="2849824-basket-buy-market-multimedia-shop-shopping-store_107977" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\2849824-basket-buy-market-multimedia-shop-shopping-store_107977.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="tasks_113292" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tasks_113292.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="searchmagnifierinterfacesymbol1_79893" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\searchmagnifierinterfacesymbol1_79893.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Ishop" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Ishop.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="218114_reports_vbd32a12666" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\218114_reports_vbd32a12666.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

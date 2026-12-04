@@ -52,6 +52,12 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmInicioCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmInicioCliente.Designer.cs">
+      <DependentUpon>FrmInicioCliente.cs</DependentUpon>
+    </Compile>
     <Compile Include="iShopDataSet.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -59,8 +65,17 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TargetaProducto.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TargetaProducto.Designer.cs">
+      <DependentUpon>TargetaProducto.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmInicioCliente.resx">
+      <DependentUpon>FrmInicioCliente.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -72,6 +87,9 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="TargetaProducto.resx">
+      <DependentUpon>TargetaProducto.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="iShopDataSet.xsc">
       <DependentUpon>iShopDataSet.xsd</DependentUpon>
     </None>
@@ -115,6 +133,12 @@
     <Content Include="iShop.accdb">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+    <None Include="Resources\218114_reports_vbd32a12666.png" />
+    <None Include="Resources\group-of-people-in-a-formation_icon-icons.com_70476.png" />
+    <None Include="Resources\tasks_113292.png" />
+    <None Include="Resources\wondicon-ui-free-parcel_111208.png" />
+    <None Include="Resources\3643769-building-home-house-main-menu-start_113416.png" />
+    <None Include="Resources\images %284%29.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
