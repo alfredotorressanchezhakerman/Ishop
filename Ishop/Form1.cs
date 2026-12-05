@@ -26,8 +26,7 @@ namespace Ishop
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            MostrarProductos();
-
+         
         }
 
         private void btnCarrito_Click(object sender, EventArgs e)
@@ -42,7 +41,9 @@ namespace Ishop
 
         private void btnInicio_Click(object sender, EventArgs e)
         {
-
+            this.Hide();
+            FrmInicioCliente Trabajadores = new FrmInicioCliente();
+            Trabajadores.Show();
         }
 
         private void flowLayoutPanelProducto_Paint(object sender, PaintEventArgs e)
@@ -52,29 +53,13 @@ namespace Ishop
 
         private void MostrarProductos(DataTable tablaProductos)
         {
-            flowLayoutPanelProducto.Controls.Clear();
-            foreach (DataRow fila in tablaProductos.Rows)
-            {
-                int id = Convert.ToInt32(fila["IdProducto"]);
-                string nombre = fila["Nombre"].ToString();
-                decimal precio = Convert.ToDecimal(fila["Precio"]);
-                Image foto = BytesAImage(fila["Imagen"] as byte[]);
 
-                var targeta = new TargetaProducto();
-                targeta.CargarDatos(id, nombre, precio, foto);
-                targeta.Margin = new Padding(10);
 
-                flowLayoutPanelProducto.Controls.Add(targeta);
-            }
         }
 
-        private Image BytesAImage(byte[] bytes)
+        private void panel1_Paint(object sender, PaintEventArgs e)
         {
-            if (bytes == null || bytes.Length == 0) return null;
-            using (var ms = new MemoryStream(bytes))
-            {
-                return Image.FromStream(ms);
-            }
+
         }
     }
 }

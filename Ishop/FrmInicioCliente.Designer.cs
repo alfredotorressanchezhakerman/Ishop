@@ -46,11 +46,11 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.pctPerfil = new System.Windows.Forms.PictureBox();
             this.label5 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.pctPerfil = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pctPerfil)).BeginInit();
@@ -192,9 +192,9 @@
             this.label7.Font = new System.Drawing.Font("Modern No. 20", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.Location = new System.Drawing.Point(32, 222);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(117, 25);
+            this.label7.Size = new System.Drawing.Size(51, 25);
             this.label7.TabIndex = 6;
-            this.label7.Text = "Direccion";
+            this.label7.Text = "Rol";
             // 
             // label4
             // 
@@ -243,6 +243,17 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Perfil";
             // 
+            // pctPerfil
+            // 
+            this.pctPerfil.BackgroundImage = global::Ishop.Properties.Resources.images__4_;
+            this.pctPerfil.Image = global::Ishop.Properties.Resources.images__4_;
+            this.pctPerfil.Location = new System.Drawing.Point(581, 21);
+            this.pctPerfil.Name = "pctPerfil";
+            this.pctPerfil.Size = new System.Drawing.Size(177, 173);
+            this.pctPerfil.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pctPerfil.TabIndex = 13;
+            this.pctPerfil.TabStop = false;
+            // 
             // label5
             // 
             this.label5.AutoSize = true;
@@ -281,28 +292,17 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(12, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(392, 29);
+            this.label1.Size = new System.Drawing.Size(452, 29);
             this.label1.TabIndex = 20;
-            this.label1.Text = "REGISTRAR CLIENTE EN 𝓲𝓢𝓱𝓸𝓹";
-            // 
-            // pctPerfil
-            // 
-            this.pctPerfil.BackgroundImage = global::Ishop.Properties.Resources.images__4_;
-            this.pctPerfil.Image = global::Ishop.Properties.Resources.images__4_;
-            this.pctPerfil.Location = new System.Drawing.Point(581, 21);
-            this.pctPerfil.Name = "pctPerfil";
-            this.pctPerfil.Size = new System.Drawing.Size(177, 173);
-            this.pctPerfil.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pctPerfil.TabIndex = 13;
-            this.pctPerfil.TabStop = false;
+            this.label1.Text = "REGISTRAR TRABAJADOR EN 𝓲𝓢𝓱𝓸𝓹";
             // 
             // pictureBox1
             // 
             this.pictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pictureBox1.Image = global::Ishop.Properties.Resources.Ishop;
-            this.pictureBox1.Location = new System.Drawing.Point(400, -64);
+            this.pictureBox1.Location = new System.Drawing.Point(470, -63);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(177, 192);
+            this.pictureBox1.Size = new System.Drawing.Size(151, 181);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 22;
             this.pictureBox1.TabStop = false;
