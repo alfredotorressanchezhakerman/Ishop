@@ -38,8 +38,10 @@
             // lblProducto
             // 
             this.lblProducto.AutoSize = true;
+            this.lblProducto.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.lblProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProducto.Location = new System.Drawing.Point(44, 61);
+            this.lblProducto.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lblProducto.Location = new System.Drawing.Point(28, 92);
             this.lblProducto.Name = "lblProducto";
             this.lblProducto.Size = new System.Drawing.Size(15, 16);
             this.lblProducto.TabIndex = 1;
@@ -48,8 +50,10 @@
             // lblPrecio
             // 
             this.lblPrecio.AutoSize = true;
+            this.lblPrecio.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.lblPrecio.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPrecio.Location = new System.Drawing.Point(44, 106);
+            this.lblPrecio.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lblPrecio.Location = new System.Drawing.Point(28, 137);
             this.lblPrecio.Name = "lblPrecio";
             this.lblPrecio.Size = new System.Drawing.Size(15, 16);
             this.lblPrecio.TabIndex = 2;
@@ -57,17 +61,20 @@
             // 
             // pcbProducto
             // 
-            this.pcbProducto.Location = new System.Drawing.Point(37, 3);
+            this.pcbProducto.Location = new System.Drawing.Point(21, 3);
             this.pcbProducto.Name = "pcbProducto";
-            this.pcbProducto.Size = new System.Drawing.Size(100, 50);
+            this.pcbProducto.Size = new System.Drawing.Size(133, 86);
+            this.pcbProducto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pcbProducto.TabIndex = 0;
             this.pcbProducto.TabStop = false;
             // 
             // lblNombre
             // 
             this.lblNombre.AutoSize = true;
+            this.lblNombre.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.lblNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombre.Location = new System.Drawing.Point(44, 90);
+            this.lblNombre.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lblNombre.Location = new System.Drawing.Point(28, 121);
             this.lblNombre.Name = "lblNombre";
             this.lblNombre.Size = new System.Drawing.Size(15, 16);
             this.lblNombre.TabIndex = 2;
@@ -82,7 +89,7 @@
             this.Controls.Add(this.lblProducto);
             this.Controls.Add(this.pcbProducto);
             this.Name = "TargetaProducto";
-            this.Size = new System.Drawing.Size(180, 150);
+            this.Size = new System.Drawing.Size(169, 170);
             this.Load += new System.EventHandler(this.TargetaProducto_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pcbProducto)).EndInit();
             this.ResumeLayout(false);

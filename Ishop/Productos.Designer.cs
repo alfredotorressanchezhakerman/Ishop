@@ -29,9 +29,10 @@
         private void InitializeComponent()
         {
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnRegresar = new System.Windows.Forms.Button();
             this.txtImagen = new System.Windows.Forms.TextBox();
             this.btnImagen = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pctProducto = new System.Windows.Forms.PictureBox();
             this.panel3 = new System.Windows.Forms.Panel();
             this.btnLimpiar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
@@ -52,7 +53,7 @@
             this.dgvProductos = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pctProducto)).BeginInit();
             this.panel3.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).BeginInit();
@@ -61,9 +62,10 @@
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.panel1.Controls.Add(this.btnRegresar);
             this.panel1.Controls.Add(this.txtImagen);
             this.panel1.Controls.Add(this.btnImagen);
-            this.panel1.Controls.Add(this.pictureBox1);
+            this.panel1.Controls.Add(this.pctProducto);
             this.panel1.Controls.Add(this.panel3);
             this.panel1.Controls.Add(this.dupStock);
             this.panel1.Controls.Add(this.label7);
@@ -82,14 +84,31 @@
             this.panel1.Size = new System.Drawing.Size(476, 467);
             this.panel1.TabIndex = 0;
             // 
+            // btnRegresar
+            // 
+            this.btnRegresar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.btnRegresar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnRegresar.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegresar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.btnRegresar.Location = new System.Drawing.Point(357, 372);
+            this.btnRegresar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnRegresar.Name = "btnRegresar";
+            this.btnRegresar.Size = new System.Drawing.Size(96, 29);
+            this.btnRegresar.TabIndex = 4;
+            this.btnRegresar.Text = "Regresar";
+            this.btnRegresar.UseVisualStyleBackColor = false;
+            this.btnRegresar.Click += new System.EventHandler(this.btnRegresar_Click);
+            // 
             // txtImagen
             // 
+            this.txtImagen.Enabled = false;
             this.txtImagen.Location = new System.Drawing.Point(278, 222);
             this.txtImagen.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtImagen.Multiline = true;
             this.txtImagen.Name = "txtImagen";
             this.txtImagen.Size = new System.Drawing.Size(72, 32);
             this.txtImagen.TabIndex = 14;
+            this.txtImagen.TextChanged += new System.EventHandler(this.txtImagen_TextChanged);
             // 
             // btnImagen
             // 
@@ -101,15 +120,17 @@
             this.btnImagen.TabIndex = 4;
             this.btnImagen.Text = "Subir Imagen..";
             this.btnImagen.UseVisualStyleBackColor = true;
+            this.btnImagen.Click += new System.EventHandler(this.btnImagen_Click);
             // 
-            // pictureBox1
+            // pctProducto
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(283, 74);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(170, 138);
-            this.pictureBox1.TabIndex = 13;
-            this.pictureBox1.TabStop = false;
+            this.pctProducto.Location = new System.Drawing.Point(283, 74);
+            this.pctProducto.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pctProducto.Name = "pctProducto";
+            this.pctProducto.Size = new System.Drawing.Size(170, 138);
+            this.pctProducto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pctProducto.TabIndex = 13;
+            this.pctProducto.TabStop = false;
             // 
             // panel3
             // 
@@ -134,6 +155,7 @@
             this.btnLimpiar.TabIndex = 3;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = true;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // btnEliminar
             // 
@@ -148,6 +170,7 @@
             this.btnEliminar.TabIndex = 2;
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = false;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
             // 
             // btnActualizar
             // 
@@ -159,6 +182,7 @@
             this.btnActualizar.TabIndex = 1;
             this.btnActualizar.Text = "Actualizar";
             this.btnActualizar.UseVisualStyleBackColor = true;
+            this.btnActualizar.Click += new System.EventHandler(this.btnActualizar_Click);
             // 
             // btnGuardar
             // 
@@ -173,6 +197,7 @@
             this.btnGuardar.TabIndex = 0;
             this.btnGuardar.Text = "Guardar";
             this.btnGuardar.UseVisualStyleBackColor = false;
+            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
             // 
             // dupStock
             // 
@@ -327,9 +352,10 @@
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "Productos";
             this.Text = "Productos";
+            this.Load += new System.EventHandler(this.Productos_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pctProducto)).EndInit();
             this.panel3.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
@@ -362,6 +388,7 @@
         private System.Windows.Forms.DataGridView dgvProductos;
         private System.Windows.Forms.TextBox txtImagen;
         private System.Windows.Forms.Button btnImagen;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pctProducto;
+        private System.Windows.Forms.Button btnRegresar;
     }
 }

@@ -30,12 +30,6 @@
         {
             this.components = new System.ComponentModel.Container();
             this.pnlInicio = new System.Windows.Forms.Panel();
-            this.label1 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.iShopDataSet = new Ishop.iShopDataSet();
-            this.productosBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.productosTableAdapter = new Ishop.iShopDataSetTableAdapters.ProductosTableAdapter();
-            this.panel5 = new System.Windows.Forms.Panel();
             this.btnTrabajadores = new System.Windows.Forms.Button();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.btnReportes = new System.Windows.Forms.Button();
@@ -44,74 +38,34 @@
             this.btnInicio = new System.Windows.Forms.Button();
             this.btnCarrito = new System.Windows.Forms.Button();
             this.btnEntrar = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.iShopDataSet = new Ishop.iShopDataSet();
+            this.productosBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.productosTableAdapter = new Ishop.iShopDataSetTableAdapters.ProductosTableAdapter();
+            this.panel5 = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnApagar = new System.Windows.Forms.Button();
             this.pnlInicio.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.iShopDataSet)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.productosBindingSource)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlInicio
             // 
             this.pnlInicio.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.pnlInicio.Controls.Add(this.btnApagar);
             this.pnlInicio.Controls.Add(this.btnTrabajadores);
             this.pnlInicio.Controls.Add(this.pictureBox2);
             this.pnlInicio.Controls.Add(this.btnReportes);
             this.pnlInicio.Controls.Add(this.btnVentas);
             this.pnlInicio.Controls.Add(this.btnProductos);
             this.pnlInicio.Controls.Add(this.btnInicio);
-            this.pnlInicio.Controls.Add(this.label1);
             this.pnlInicio.Controls.Add(this.btnCarrito);
             this.pnlInicio.Controls.Add(this.btnEntrar);
-            this.pnlInicio.Controls.Add(this.pictureBox1);
-            this.pnlInicio.Controls.Add(this.textBox1);
             this.pnlInicio.Location = new System.Drawing.Point(0, 2);
             this.pnlInicio.Name = "pnlInicio";
             this.pnlInicio.Size = new System.Drawing.Size(958, 77);
             this.pnlInicio.TabIndex = 0;
             this.pnlInicio.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlInicio_Paint);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(615, 7);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(55, 16);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Buscar";
-            // 
-            // textBox1
-            // 
-            this.textBox1.BackColor = System.Drawing.SystemColors.Window;
-            this.textBox1.Location = new System.Drawing.Point(618, 9);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(177, 55);
-            this.textBox1.TabIndex = 0;
-            // 
-            // iShopDataSet
-            // 
-            this.iShopDataSet.DataSetName = "iShopDataSet";
-            this.iShopDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
-            // productosBindingSource
-            // 
-            this.productosBindingSource.DataMember = "Productos";
-            this.productosBindingSource.DataSource = this.iShopDataSet;
-            // 
-            // productosTableAdapter
-            // 
-            this.productosTableAdapter.ClearBeforeFill = true;
-            // 
-            // panel5
-            // 
-            this.panel5.Location = new System.Drawing.Point(0, 85);
-            this.panel5.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(958, 503);
-            this.panel5.TabIndex = 4;
             // 
             // btnTrabajadores
             // 
@@ -129,6 +83,7 @@
             this.btnTrabajadores.Text = "Trabajadores";
             this.btnTrabajadores.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnTrabajadores.UseVisualStyleBackColor = false;
+            this.btnTrabajadores.Click += new System.EventHandler(this.btnTrabajadores_Click);
             // 
             // pictureBox2
             // 
@@ -173,6 +128,7 @@
             this.btnVentas.Text = "Historial de ventas";
             this.btnVentas.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnVentas.UseVisualStyleBackColor = false;
+            this.btnVentas.Click += new System.EventHandler(this.btnVentas_Click);
             // 
             // btnProductos
             // 
@@ -190,6 +146,7 @@
             this.btnProductos.Text = "Productos";
             this.btnProductos.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnProductos.UseVisualStyleBackColor = false;
+            this.btnProductos.Click += new System.EventHandler(this.btnProductos_Click);
             // 
             // btnInicio
             // 
@@ -226,7 +183,7 @@
             this.btnCarrito.Text = "Carrito";
             this.btnCarrito.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnCarrito.UseVisualStyleBackColor = false;
-            this.btnCarrito.Click += new System.EventHandler(this.btnEntrar_Click);
+            this.btnCarrito.Click += new System.EventHandler(this.btnCarrito_Click);
             // 
             // btnEntrar
             // 
@@ -246,15 +203,38 @@
             this.btnEntrar.UseVisualStyleBackColor = false;
             this.btnEntrar.Click += new System.EventHandler(this.btnEntrar_Click);
             // 
-            // pictureBox1
+            // iShopDataSet
             // 
-            this.pictureBox1.Image = global::Ishop.Properties.Resources.searchmagnifierinterfacesymbol1_79893;
-            this.pictureBox1.Location = new System.Drawing.Point(766, 10);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(29, 27);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 1;
-            this.pictureBox1.TabStop = false;
+            this.iShopDataSet.DataSetName = "iShopDataSet";
+            this.iShopDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
+            // 
+            // productosBindingSource
+            // 
+            this.productosBindingSource.DataMember = "Productos";
+            this.productosBindingSource.DataSource = this.iShopDataSet;
+            // 
+            // productosTableAdapter
+            // 
+            this.productosTableAdapter.ClearBeforeFill = true;
+            // 
+            // panel5
+            // 
+            this.panel5.AutoScroll = true;
+            this.panel5.Location = new System.Drawing.Point(0, 85);
+            this.panel5.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(958, 503);
+            this.panel5.TabIndex = 4;
+            // 
+            // btnApagar
+            // 
+            this.btnApagar.Location = new System.Drawing.Point(706, 10);
+            this.btnApagar.Name = "btnApagar";
+            this.btnApagar.Size = new System.Drawing.Size(75, 37);
+            this.btnApagar.TabIndex = 9;
+            this.btnApagar.Text = "Salir";
+            this.btnApagar.UseVisualStyleBackColor = true;
+            this.btnApagar.Click += new System.EventHandler(this.btnApagar_Click);
             // 
             // Form1
             // 
@@ -267,11 +247,9 @@
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.pnlInicio.ResumeLayout(false);
-            this.pnlInicio.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.iShopDataSet)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.productosBindingSource)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -279,10 +257,7 @@
         #endregion
 
         private System.Windows.Forms.Panel pnlInicio;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Button btnEntrar;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pictureBox2;
         private iShopDataSet iShopDataSet;
         private System.Windows.Forms.BindingSource productosBindingSource;
@@ -293,7 +268,8 @@
         private System.Windows.Forms.Button btnProductos;
         private System.Windows.Forms.Button btnInicio;
         private System.Windows.Forms.Button btnCarrito;
-        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.FlowLayoutPanel panel5;
+        private System.Windows.Forms.Button btnApagar;
     }
 }
 
